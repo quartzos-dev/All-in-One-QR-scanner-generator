@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">All-in-One Scanner Generator</string>
+    <string name="hint_content">Content</string>
+    <string name="hint_foreground_hex">Foreground color (#000000)</string>
+    <string name="hint_background_hex">Background color (#FFFFFF)</string>
+    <string name="hint_error_correction">Error correction (QR only)</string>
+    <string name="action_generate">Generate</string>
+    <string name="generated_code_desc">Generated code preview</string>
+    <string name="action_start_scan">Start Scan</string>
+    <string name="flashlight_on_open">Flashlight on open</string>
+    <string name="msg_enter_content">Enter content.</string>
+    <string name="msg_invalid_unsupported">Invalid or unsupported value for %1$s</string>
+    <string name="msg_no_code_scanned">No code scanned.</string>
+    <string name="msg_camera_required">Camera permission is required.</string>
+    <string name="scan_prompt">Scan any supported 1D/2D code</string>
+</resources>
